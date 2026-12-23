@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-23T13:54:24+00:00",
- "open": 35,
+ "updated_at": "2026-12-23T23:01:09+00:00",
+ "open": 34,
  "employers": 13,
  "employers_tracked": 81,
  "sources_ok": 32,
  "by_type": {
-  "placement": 22,
+  "placement": 21,
   "internship": 13,
   "insight": 0
  }
