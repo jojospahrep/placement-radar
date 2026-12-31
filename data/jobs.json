@@ -1693,7 +1693,7 @@
    ],
    "first_seen": "2026-10-22T01:05:59+00:00",
    "id": "9b462e7aedd1",
-   "last_seen": "2026-12-30T23:44:15+00:00",
+   "last_seen": "2026-12-31T06:30:19+00:00",
    "location": "Birmingham, West Midlands, United Kingdom",
    "misses": 0,
    "posted": "2026-09-14",
@@ -2443,7 +2443,7 @@
    "duplicate_of": "eda4ad45934a",
    "first_seen": "2026-11-09T22:25:44+00:00",
    "id": "d6707c9e3a52",
-   "last_seen": "2026-12-30T23:44:15+00:00",
+   "last_seen": "2026-12-31T06:30:19+00:00",
    "location": "Worcester, England, United Kingdom",
    "misses": 0,
    "posted": "2026-11-09",
@@ -2715,7 +2715,7 @@
    ],
    "first_seen": "2026-10-22T01:05:59+00:00",
    "id": "e733e824a0a8",
-   "last_seen": "2026-12-30T23:44:15+00:00",
+   "last_seen": "2026-12-31T06:30:19+00:00",
    "location": "Denham, England, United Kingdom",
    "misses": 0,
    "posted": "2026-10-13",
@@ -2893,7 +2893,7 @@
    ],
    "first_seen": "2026-11-04T19:48:58+00:00",
    "id": "eda4ad45934a",
-   "last_seen": "2026-12-30T23:44:15+00:00",
+   "last_seen": "2026-12-31T06:30:19+00:00",
    "location": "Worcester, England, United Kingdom",
    "misses": 0,
    "posted": "2026-11-04",
@@ -3180,59 +3180,20 @@
   }
  },
  "rejects": {
-  "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Alpharetta-Georgia-United-States-of-America/Application-Engineering-Intern---Summer-2027_JR00045706": "2026-12-01T02:15:32+00:00",
-  "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Baden-Daettwil-Aargau-Switzerland/Internship-in-Domain-Adaptation-for-Time-Series-Using-Deep-Learning--80-100--_JR00026201": "2026-12-01T02:15:32+00:00",
-  "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Houston-Texas-United-States-of-America/Quotations-Support-Intern---Summer-2027_JR00046563": "2026-12-01T02:15:32+00:00",
-  "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Pinetops-North-Carolina-United-States-of-America/Health--Safety-and-Environment-Intern--Summer-2027_JR00049917": "2026-12-01T02:15:32+00:00",
-  "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/USA-NC-Cary/IS-Common-Infrastructure-Intern--Summer-2027_JR00047125": "2026-12-01T02:15:32+00:00",
-  "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/USA-NM-Albuquerque/Finance-Operations-Intern---Summer-2027_JR00048203": "2026-12-01T02:15:32+00:00",
-  "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/USA-OH-Cleveland/Systems-Engineering-Intern---Summer-2027_JR00047388": "2026-12-01T02:15:32+00:00",
-  "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/USA-SC-Florence/R-D-Intern--Florence---Summer-2027_JR00046528": "2026-12-01T02:15:32+00:00",
-  "https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/Summer-2027-Mechanical-Engineer-Intern--Bachelor-s-Master-s--Santa-Clara--CA-_R2627737": "2026-12-01T02:15:32+00:00",
-  "https://amat.wd1.myworkdayjobs.com/en-US/External/job/SingaporeSGP/College-intern---Process-development-in-degas--preclean--PVD-chambers-for-RLD-Bump-application_R2630102": "2026-12-01T02:15:32+00:00",
-  "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/RF---Embedded-Software-Intern_R267086": "2026-12-01T02:15:32+00:00",
-  "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/Denmark---Copenhagen/Student-Assistant--Marketing--Denmark----Nordic-Marketing-Company_R-265331": "2026-12-01T02:15:32+00:00",
-  "https://bakerhughes.wd5.myworkdayjobs.com/en-US/bakerhughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Emerging-Talent---Engineering-Internship-2026-Opportunities--Florence-_R162949": "2026-12-01T02:15:32+00:00",
   "https://cadence.wd1.myworkdayjobs.com/en-US/External_Careers/job/BELO-HORIZONTE/Intern--Application-Engineering---CAE-Structural-Simulation_R57465": "2026-12-20T12:26:25+00:00",
-  "https://cadence.wd1.myworkdayjobs.com/en-US/External_Careers/job/CESSON-SEVIGNE-01/AI-Transformation-Associate-Intern-for-Marketing_R57392-1": "2026-12-01T02:15:32+00:00",
   "https://cadence.wd1.myworkdayjobs.com/en-US/External_Careers/job/CESSON-SEVIGNE-01/Digital-Verification-Intern_R57455": "2026-12-20T12:26:25+00:00",
   "https://cadence.wd1.myworkdayjobs.com/en-US/External_Careers/job/Nanjing/Intern-Physical-Design-Engineer_R57432": "2026-12-20T12:26:25+00:00",
-  "https://cadence.wd1.myworkdayjobs.com/en-US/External_Careers/job/SAN-JOSE/QTM-Intern_R57343-1": "2026-12-01T02:15:32+00:00",
   "https://carrier.wd5.myworkdayjobs.com/en-US/Jobs/job/CAN03-Carrier-Charlotte-9701-Old-Statesville-Road-Charlotte-NC-28269-USA/Logistics-Intern---Spring_30221113-2": "2026-12-24T22:59:34+00:00",
   "https://carrier.wd5.myworkdayjobs.com/en-US/Jobs/job/CAT02-Carrier--Collierville-97-South-Byhalia-Road-Collierville-TN-38017-USA/Quality-Engineer-Intern---Summer_30224385": "2026-12-24T22:59:34+00:00",
   "https://carrier.wd5.myworkdayjobs.com/en-US/Jobs/job/OH07-3868-Congress-Parkway-Richfield-OH-44286-USA/General-Engineering-Intern---Summer_30221656": "2026-12-24T22:59:34+00:00",
-  "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Nashville-Tennessee/XMLNAME-2027-Summer-Intern---Information-Technology_R0000387802": "2026-12-01T02:15:32+00:00",
-  "https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Evendale/US-Communications-Intern---Summer-2027_R5039319-1": "2026-12-01T02:15:32+00:00",
-  "https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Jacksonville/High-School-Manufacturing-Co-op---Path-to-Full-Time-Hire_R5043917-1": "2026-12-01T02:15:32+00:00",
-  "https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/USA---New-York---Malta/Device-Engineering-Intern--Silicon-Photonics--Summer-2027-_JR-2604263": "2026-12-01T02:15:32+00:00",
-  "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Italy---Rosia/Internship--AO-MSAT-Intern--2026_450522": "2026-12-01T02:15:32+00:00",
-  "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214086": "2026-12-01T02:15:32+00:00",
-  "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Ireland-Leixlip/Industrial-Manufacturing-Engineering-Intern_JR0289615": "2026-12-01T02:15:32+00:00",
-  "https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Pune-Maharashtra-India/IT-Intern_WD30286369": "2026-12-01T02:15:32+00:00",
-  "https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Pune-Maharashtra-India/IT-Intern_WD30286370": "2026-12-01T02:15:32+00:00",
-  "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Blackpool-Lancashire-United-Kingdom/Marketing-Student-Placement-2027_R-107908": "2026-12-01T02:15:32+00:00",
   "https://jobs.smartrecruiters.com/BoschGroup/743999836682599": "2026-12-22T14:08:40+00:00",
   "https://jobs.smartrecruiters.com/BoschGroup/744000083431505": "2026-12-22T14:08:40+00:00",
   "https://jobs.smartrecruiters.com/BoschGroup/744000143286019": "2026-12-22T14:08:40+00:00",
   "https://jobs.smartrecruiters.com/BoschGroup/744000155920144": "2026-12-22T14:08:40+00:00",
-  "https://jobs.smartrecruiters.com/BoschGroup/744000164273439": "2026-12-01T02:15:32+00:00",
   "https://jobs.smartrecruiters.com/BoschGroup/744000165047429": "2026-12-04T07:58:24+00:00",
   "https://jobs.smartrecruiters.com/BoschGroup/744000166426639": "2026-12-10T22:53:01+00:00",
   "https://jobs.smartrecruiters.com/BoschGroup/744000167386409": "2026-12-16T21:07:40+00:00",
   "https://jobs.smartrecruiters.com/BoschGroup/744000167624239": "2026-12-17T13:13:04+00:00",
-  "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Milpitas-CA/Mechanical-Engineering-Internship_2643486-1": "2026-12-01T02:15:32+00:00",
-  "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-2": "2026-12-01T02:15:32+00:00",
-  "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Trevoux-Rhne-Alpes-France/Stage-Ingnieur-e--Amlioration-Continue---Operational-Excellence-F-H_R82438-1": "2026-12-01T02:15:32+00:00",
-  "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Development-Process-Integration_JR118745": "2026-12-01T02:15:32+00:00",
-  "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Fab-10A-Singapore/Intern---HBM-Manufacturing-Data-Analytics---Automation-Technician_JR118541": "2026-12-01T02:15:32+00:00",
-  "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product---System-Engineering--Media-Health-Manufacturing_JR118471": "2026-12-01T02:15:32+00:00",
-  "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Fab-10NX-Singapore/Intern---Change-Management_JR117402": "2026-12-01T02:15:32+00:00",
-  "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Fab-10NX-Singapore/Intern---Manufacturing-Technician--Wet-Process-_JR119131": "2026-12-01T02:15:32+00:00",
-  "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Fab-10NX-Singapore/Intern---Manufacturing-Technician_JR119126": "2026-12-01T02:15:32+00:00",
-  "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Fab-10W-Singapore/Intern---Manufacturing-Technician--Wet-Process-_JR119132": "2026-12-01T02:15:32+00:00",
-  "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Jalisco-Mexico/Design-Engineer---HBM-Layout-INTERN_JR113527": "2026-12-01T02:15:32+00:00",
-  "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Jalisco-Mexico/Engineer-Intern---HBM-Verification_JR116426": "2026-12-01T02:15:32+00:00",
-  "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Taichung---TCP-Taiwan/FY27-Semester-Intern-TCP-Probe-Equipment-Shift-Engineer_JR116113-1": "2026-12-01T02:15:32+00:00",
   "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Allen-TX-TX139/Communications-Systems-Engineering-Intern--2027-Internship----In-Office_R70065": "2026-12-20T21:42:05+00:00",
   "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591": "2026-12-20T21:42:05+00:00",
   "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Chicago-IL/Cyber-Security---2027-Summer-Internship--Chicago-Hybrid-_R71344": "2026-12-20T21:42:05+00:00",
@@ -3248,588 +3209,576 @@
   "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Plantation-FL/XMLNAME-2027-Software-Engineering-Summer-Internship_R68125": "2026-12-20T21:42:05+00:00",
   "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024": "2026-12-20T21:42:05+00:00",
   "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553": "2026-12-20T21:42:05+00:00",
-  "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446": "2026-12-20T21:42:05+00:00",
-  "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593": "2026-12-01T02:15:32+00:00",
-  "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120": "2026-12-01T02:15:32+00:00",
-  "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Retail-Intelligence-Marketing-Intern--Retail-Marketing---Summer-2027_JR2030619": "2026-12-01T02:15:32+00:00",
-  "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Eindhoven/Internship--Sports-Analytics-from-3D-Video--Master-_595824": "2026-12-01T02:15:32+00:00",
-  "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Latham-New-York-United-States/Intern---Supply-Chain---Latham--NY---Summer-2027_594752": "2026-12-01T02:15:32+00:00",
-  "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Lodz/Trade-Compliance-Intern-with-German--all-genders-_596205-1": "2026-12-01T02:15:32+00:00",
-  "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Plymouth-Minnesota-United-States/Co-op---Advanced-Manufacturing-Engineer---Plymouth--MN---Summer-2027_596341": "2026-12-01T02:15:32+00:00",
-  "https://sanofi.wd3.myworkdayjobs.com/en-US/sanofiCareers/job/Stockholm/People---Culture-Communications---Student-Worker_R2881042": "2026-12-01T02:15:32+00:00",
-  "https://sanofi.wd3.myworkdayjobs.com/en-US/sanofiCareers/job/Stockholm/Regulatory-Affairs-Student-Worker_R2881145": "2026-12-01T02:15:32+00:00",
-  "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Praha/STAGE---Agentic-AI-to-support-Web-UI-and-API-testing---H-F_R0344862": "2026-12-01T02:15:32+00:00",
-  "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Singapore/IT-Security-Intern---Process-Automation---Analytics_R0345662": "2026-12-01T02:15:32+00:00",
-  "https://unilever.wd3.myworkdayjobs.com/en-US/Unilever_Experienced_Professionals/job/Warsaw-Poland/Intern--Procurement-_R-1192106": "2026-12-01T02:15:32+00:00"
+  "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446": "2026-12-20T21:42:05+00:00"
  },
  "sources": {
   "ashby:enpal": {
-   "checked": "2026-12-30T23:44:11+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Enpal",
    "error": null,
    "ok": true,
    "raw": 14
   },
   "ashby:humanoid": {
-   "checked": "2026-12-30T23:44:11+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Humanoid",
    "error": null,
    "ok": true,
    "raw": 0
   },
   "ashby:lightsource": {
-   "checked": "2026-12-30T23:44:11+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Lightsource bp",
    "error": null,
    "ok": true,
    "raw": 0
   },
   "ashby:oxa": {
-   "checked": "2026-12-30T23:44:11+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Oxa",
    "error": null,
    "ok": true,
    "raw": 0
   },
   "ashby:skydio": {
-   "checked": "2026-12-30T23:44:11+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Skydio",
    "error": null,
    "ok": true,
    "raw": 23
   },
   "ashby:wayve": {
-   "checked": "2026-12-30T23:44:11+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Wayve",
    "error": null,
    "ok": true,
    "raw": 3
   },
   "greenhouse:agilityrobotics": {
-   "checked": "2026-12-30T23:44:11+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Agility Robotics",
    "error": null,
    "ok": true,
    "raw": 0
   },
   "greenhouse:apptronik": {
-   "checked": "2026-12-30T23:44:11+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Apptronik",
    "error": null,
    "ok": true,
    "raw": 0
   },
   "greenhouse:asteralabs": {
-   "checked": "2026-12-30T23:44:10+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Astera Labs",
    "error": null,
    "ok": true,
    "raw": 4
   },
   "greenhouse:dexory": {
-   "checked": "2026-12-30T23:44:10+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Dexory",
    "error": null,
    "ok": true,
    "raw": 0
   },
   "greenhouse:figure": {
-   "checked": "2026-12-30T23:44:11+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Figure",
    "error": null,
    "ok": true,
    "raw": 0
   },
   "greenhouse:flyzipline": {
-   "checked": "2026-12-30T23:44:11+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Zipline",
    "error": null,
    "ok": true,
    "raw": 4
   },
   "greenhouse:formlabs": {
-   "checked": "2026-12-30T23:44:11+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Formlabs",
    "error": null,
    "ok": true,
    "raw": 25
   },
   "greenhouse:fractile": {
-   "checked": "2026-12-30T23:44:10+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Fractile",
    "error": "HTTPError: HTTP Error 404: Not Found",
    "ok": false,
    "raw": 0
   },
   "greenhouse:graphcore": {
-   "checked": "2026-12-30T23:44:10+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Graphcore",
    "error": null,
    "ok": true,
    "raw": 2
   },
   "greenhouse:helsing": {
-   "checked": "2026-12-30T23:44:11+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Helsing",
    "error": null,
    "ok": true,
    "raw": 1
   },
   "greenhouse:isaraerospace": {
-   "checked": "2026-12-30T23:44:11+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Isar Aerospace",
    "error": null,
    "ok": true,
    "raw": 1
   },
   "greenhouse:kodiak": {
-   "checked": "2026-12-30T23:44:11+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Kodiak",
    "error": null,
    "ok": true,
    "raw": 2
   },
   "greenhouse:lightmatter": {
-   "checked": "2026-12-30T23:44:10+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Lightmatter",
    "error": null,
    "ok": true,
    "raw": 16
   },
   "greenhouse:monzo": {
-   "checked": "2026-12-30T23:44:11+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Monzo",
    "error": null,
    "ok": true,
    "raw": 0
   },
   "greenhouse:neuralink": {
-   "checked": "2026-12-30T23:44:11+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Neuralink",
    "error": null,
    "ok": true,
    "raw": 18
   },
   "greenhouse:nuro": {
-   "checked": "2026-12-30T23:44:11+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Nuro",
    "error": null,
    "ok": true,
-   "raw": 0
+   "raw": 1
   },
   "greenhouse:ovoenergy": {
-   "checked": "2026-12-30T23:44:11+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "OVO Energy",
    "error": null,
    "ok": true,
    "raw": 0
   },
   "greenhouse:psiquantum": {
-   "checked": "2026-12-30T23:44:10+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "PsiQuantum",
    "error": null,
    "ok": true,
    "raw": 5
   },
   "greenhouse:riverlane": {
-   "checked": "2026-12-30T23:44:10+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Riverlane",
    "error": null,
    "ok": true,
    "raw": 0
   },
   "greenhouse:spire": {
-   "checked": "2026-12-30T23:44:11+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Spire Global",
    "error": null,
    "ok": true,
    "raw": 0
   },
   "greenhouse:tenstorrent": {
-   "checked": "2026-12-30T23:44:10+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Tenstorrent",
    "error": null,
    "ok": true,
    "raw": 0
   },
   "greenhouse:waymo": {
-   "checked": "2026-12-30T23:44:11+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Waymo",
    "error": null,
    "ok": true,
    "raw": 0
   },
   "lever:shieldai": {
-   "checked": "2026-12-30T23:44:11+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Shield AI",
    "error": null,
    "ok": true,
    "raw": 0
   },
   "smartrecruiters:BoschGroup": {
-   "checked": "2026-12-30T23:44:11+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Bosch",
    "error": null,
    "ok": true,
    "raw": 4
   },
   "smartrecruiters:Continental": {
-   "checked": "2026-12-30T23:44:15+00:00",
+   "checked": "2026-12-31T06:30:19+00:00",
    "company": "Continental",
    "error": null,
    "ok": true,
    "raw": 0
   },
   "smartrecruiters:Rotork": {
-   "checked": "2026-12-30T23:44:15+00:00",
+   "checked": "2026-12-31T06:30:19+00:00",
    "company": "Rotork",
    "error": null,
    "ok": true,
    "raw": 0
   },
   "smartrecruiters:Wabtec": {
-   "checked": "2026-12-30T23:44:15+00:00",
+   "checked": "2026-12-31T06:30:19+00:00",
    "company": "Wabtec",
    "error": null,
    "ok": true,
    "raw": 0
   },
   "workday:3m": {
-   "checked": "2026-12-30T23:43:57+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "3M",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:abb": {
-   "checked": "2026-12-30T23:43:57+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "ABB",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:amat": {
-   "checked": "2026-12-30T23:44:07+00:00",
+   "checked": "2026-12-31T06:30:11+00:00",
    "company": "Applied Materials",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:analogdevices": {
-   "checked": "2026-12-30T23:44:07+00:00",
+   "checked": "2026-12-31T06:30:08+00:00",
    "company": "Analog Devices",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:astrazeneca": {
-   "checked": "2026-12-30T23:44:04+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "AstraZeneca",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:bakerhughes": {
-   "checked": "2026-12-30T23:44:00+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Baker Hughes",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:boeing": {
-   "checked": "2026-12-30T23:43:57+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Boeing",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:broadcom": {
-   "checked": "2026-12-30T23:44:07+00:00",
+   "checked": "2026-12-31T06:30:12+00:00",
    "company": "Broadcom",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:cadence": {
-   "checked": "2026-12-30T23:44:07+00:00",
+   "checked": "2026-12-31T06:30:08+00:00",
    "company": "Cadence",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:carrier": {
-   "checked": "2026-12-30T23:43:57+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Carrier",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:cat": {
-   "checked": "2026-12-30T23:43:57+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Caterpillar",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:centrica": {
-   "checked": "2026-12-30T23:44:01+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Centrica",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:chevron": {
-   "checked": "2026-12-30T23:44:01+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Chevron",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:dupont": {
-   "checked": "2026-12-30T23:44:04+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "DuPont",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:dyson": {
-   "checked": "2026-12-30T23:43:57+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Dyson",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:geaerospace": {
-   "checked": "2026-12-30T23:43:57+00:00",
+   "checked": "2026-12-31T06:30:00+00:00",
    "company": "GE Aerospace",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:globalfoundries": {
-   "checked": "2026-12-30T23:44:10+00:00",
+   "checked": "2026-12-31T06:30:14+00:00",
    "company": "GlobalFoundries",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:gsk": {
-   "checked": "2026-12-30T23:44:04+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "GSK",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:hitachi": {
-   "checked": "2026-12-30T23:43:57+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Hitachi",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:hpe": {
-   "checked": "2026-12-30T23:44:10+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "HPE",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:iberdrola": {
-   "checked": "2026-12-30T23:44:01+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Iberdrola / ScottishPower",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:intel": {
-   "checked": "2026-12-30T23:44:04+00:00",
+   "checked": "2026-12-31T06:30:08+00:00",
    "company": "Intel",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:jci": {
-   "checked": "2026-12-30T23:43:57+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Johnson Controls",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:jj": {
-   "checked": "2026-12-30T23:44:04+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Johnson & Johnson",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:kbr": {
-   "checked": "2026-12-30T23:43:57+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "KBR",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:kla": {
-   "checked": "2026-12-30T23:44:07+00:00",
+   "checked": "2026-12-31T06:30:11+00:00",
    "company": "KLA",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:lumentum": {
-   "checked": "2026-12-30T23:44:10+00:00",
+   "checked": "2026-12-31T06:30:14+00:00",
    "company": "Lumentum",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:marvell": {
-   "checked": "2026-12-30T23:44:07+00:00",
+   "checked": "2026-12-31T06:30:12+00:00",
    "company": "Marvell",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:medtronic": {
-   "checked": "2026-12-30T23:44:04+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Medtronic",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:micron": {
-   "checked": "2026-12-30T23:44:07+00:00",
+   "checked": "2026-12-31T06:30:12+00:00",
    "company": "Micron",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:motorolasolutions": {
-   "checked": "2026-12-30T23:44:10+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Motorola Solutions",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:novartis": {
-   "checked": "2026-12-30T23:44:04+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Novartis",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:nvidia": {
-   "checked": "2026-12-30T23:44:04+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "NVIDIA",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:nxp": {
-   "checked": "2026-12-30T23:44:07+00:00",
+   "checked": "2026-12-31T06:30:08+00:00",
    "company": "NXP",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "error": "HTTPError: HTTP Error 422: Unprocessable Entity",
    "ok": false,
    "raw": 0
   },
   "workday:pfizer": {
-   "checked": "2026-12-30T23:44:04+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Pfizer",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:philips": {
-   "checked": "2026-12-30T23:44:04+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Philips",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:renishaw": {
-   "checked": "2026-12-30T23:43:57+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Renishaw",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:rockwellautomation": {
-   "checked": "2026-12-30T23:43:57+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Rockwell Automation",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:rollsroyce": {
-   "checked": "2026-12-30T23:43:57+00:00",
+   "checked": "2026-12-31T06:30:00+00:00",
    "company": "Rolls-Royce",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:sanofi": {
-   "checked": "2026-12-30T23:44:04+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Sanofi",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:sec": {
-   "checked": "2026-12-30T23:44:10+00:00",
+   "checked": "2026-12-31T06:30:14+00:00",
    "company": "Samsung",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:shell": {
-   "checked": "2026-12-30T23:44:01+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Shell",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:sky": {
-   "checked": "2026-12-30T23:44:10+00:00",
+   "checked": "2026-12-31T06:30:16+00:00",
    "company": "Sky",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:smithnephew": {
-   "checked": "2026-12-30T23:44:04+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Smith+Nephew",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:stellantis": {
-   "checked": "2026-12-30T23:43:57+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Stellantis",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:stryker": {
-   "checked": "2026-12-30T23:44:04+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Stryker",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:thales": {
-   "checked": "2026-12-30T23:43:57+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Thales",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   },
   "workday:unilever": {
-   "checked": "2026-12-30T23:43:57+00:00",
+   "checked": "2026-12-31T06:30:07+00:00",
    "company": "Unilever",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "ok": false,
    "raw": 0
   }
  },
- "updated_at": "2026-12-30T23:44:15+00:00"
+ "updated_at": "2026-12-31T06:30:19+00:00"
 }
